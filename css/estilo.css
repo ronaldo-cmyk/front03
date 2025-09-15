@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+div{
+    width: 50vw;
+    border: 2px solid black;
+    text-align: center;
+
+}
+#topo-site{
+height: 20vh;
+
+    background-color: #e5e5e5e5;
+    position: relative;
+}
+.titulo-site{
+    position: absolute;
+    top : 50%;
+    left: 50%;
+   transform: translate(-50%, -50%);
+}
